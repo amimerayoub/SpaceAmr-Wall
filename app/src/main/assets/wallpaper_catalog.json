@@ -1,0 +1,346 @@
+[
+  {
+    "id": "sl_001",
+    "name": "Golden Hour",
+    "category": "Soft Light",
+    "timeOfDay": "morning",
+    "filename": "golden_hour.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "sl_002",
+    "name": "Warm Sunrise",
+    "category": "Soft Light",
+    "timeOfDay": "morning",
+    "filename": "warm_sunrise.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "sl_003",
+    "name": "Soft Glow",
+    "category": "Soft Light",
+    "timeOfDay": "morning",
+    "filename": "soft_glow.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "nat_001",
+    "name": "Mountain Lake",
+    "category": "Nature",
+    "timeOfDay": "morning",
+    "filename": "mountain_lake.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "nat_002",
+    "name": "Forest Path",
+    "category": "Nature",
+    "timeOfDay": "morning",
+    "filename": "forest_path.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "nat_003",
+    "name": "Flower Field",
+    "category": "Nature",
+    "timeOfDay": "morning",
+    "filename": "flower_field.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "min_001",
+    "name": "Clean Lines",
+    "category": "Minimal",
+    "timeOfDay": "morning",
+    "filename": "clean_lines.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "min_002",
+    "name": "Pastel Shapes",
+    "category": "Minimal",
+    "timeOfDay": "morning",
+    "filename": "pastel_shapes.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "abs_001",
+    "name": "Color Waves",
+    "category": "Abstract",
+    "timeOfDay": "afternoon",
+    "filename": "color_waves.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "abs_002",
+    "name": "Fluid Art",
+    "category": "Abstract",
+    "timeOfDay": "afternoon",
+    "filename": "fluid_art.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "abs_003",
+    "name": "Geometric Dream",
+    "category": "Abstract",
+    "timeOfDay": "afternoon",
+    "filename": "geometric_dream.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "car_001",
+    "name": "Supercar Night",
+    "category": "Cars",
+    "timeOfDay": "afternoon",
+    "filename": "supercar_night.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "car_002",
+    "name": "Classic Ride",
+    "category": "Cars",
+    "timeOfDay": "afternoon",
+    "filename": "classic_ride.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_001",
+    "name": "Anime Sky",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "anime_sky.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_002",
+    "name": "Sakura Dream",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "sakura_dream.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "spc_001",
+    "name": "Galaxy Deep",
+    "category": "Space",
+    "timeOfDay": "afternoon",
+    "filename": "galaxy_deep.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "spc_002",
+    "name": "Nebula Colors",
+    "category": "Space",
+    "timeOfDay": "afternoon",
+    "filename": "nebula_colors.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "spc_003",
+    "name": "Astronaut Float",
+    "category": "Space",
+    "timeOfDay": "afternoon",
+    "filename": "astronaut_float.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "amo_001",
+    "name": "Pure Black",
+    "category": "AMOLED",
+    "timeOfDay": "evening",
+    "filename": "pure_black.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "amo_002",
+    "name": "Neon Lines",
+    "category": "AMOLED",
+    "timeOfDay": "evening",
+    "filename": "neon_lines.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "amo_003",
+    "name": "Dark Glow",
+    "category": "AMOLED",
+    "timeOfDay": "evening",
+    "filename": "dark_glow.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "drk_001",
+    "name": "Midnight City",
+    "category": "Dark",
+    "timeOfDay": "evening",
+    "filename": "midnight_city.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "drk_002",
+    "name": "Dark Mountains",
+    "category": "Dark",
+    "timeOfDay": "evening",
+    "filename": "dark_mountains.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "cyb_001",
+    "name": "Cyber Grid",
+    "category": "Cyber",
+    "timeOfDay": "evening",
+    "filename": "cyber_grid.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "cyb_002",
+    "name": "Neon City",
+    "category": "Cyber",
+    "timeOfDay": "evening",
+    "filename": "neon_city.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "cyb_003",
+    "name": "Digital Rain",
+    "category": "Cyber",
+    "timeOfDay": "evening",
+    "filename": "digital_rain.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "quo_001",
+    "name": "Dream Big",
+    "category": "Quotes",
+    "timeOfDay": "evening",
+    "filename": "dream_big.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "quo_002",
+    "name": "Stay Focused",
+    "category": "Quotes",
+    "timeOfDay": "evening",
+    "filename": "stay_focused.webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_003",
+    "name": "Naruto 1",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (1).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_004",
+    "name": "Naruto 2",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (2).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_005",
+    "name": "Naruto 3",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (3).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_006",
+    "name": "Naruto 4",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (4).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_007",
+    "name": "Naruto 5",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (5).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_008",
+    "name": "Naruto 6",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (6).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_009",
+    "name": "Naruto 7",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (7).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_010",
+    "name": "Naruto 8",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (8).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_011",
+    "name": "Naruto 9",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (9).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_012",
+    "name": "Naruto 10",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "naruto (10).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_013",
+    "name": "Solo Leveling 1",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "solo levling  (1).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_014",
+    "name": "Solo Leveling 2",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "solo levling  (2).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_015",
+    "name": "Solo Leveling 3",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "solo levling  (3).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_016",
+    "name": "Solo Leveling 4",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "solo levling  (4).webp",
+    "resolution": "1080x1920"
+  },
+  {
+    "id": "ani_017",
+    "name": "Solo Leveling 5",
+    "category": "Anime",
+    "timeOfDay": "afternoon",
+    "filename": "solo levling  (5).webp",
+    "resolution": "1080x1920"
+  }
+]
